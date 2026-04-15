@@ -36,7 +36,7 @@
 ## 4. Kaggle 成绩
 请填写你最终提交到 Kaggle 的结果：
 
-- **Public Score**：尚未在 Kaggle 页面完成最终提交，当前最佳本地 5 折 ROC-AUC 为 0.949733
+- **Public Score**：0.94628
 - **Private Score**（如有）：尚无
 - **排名**（如能看到可填写）：尚无
 
@@ -45,7 +45,7 @@
 ## 5. Kaggle 截图
 请在下方插入 Kaggle 提交结果截图，要求能清楚看到分数信息。
 
-![Kaggle截图](./images/kaggle_score.png)
+![Kaggle截图](./images/kaggle.jpg)
 
 > 建议将截图保存在 `images` 文件夹中。  
 > 截图文件名示例：`2023123456_张三_kaggle_score.png`
@@ -173,7 +173,7 @@ RenKe-rk12021015-ML-Experiment2/
 ├─ data/
 │  └─ DATASET.md
 ├─ images/
-│  └─ kaggle_score.png
+│  └─ kaggle.jpg
 ├─ logs/
 │  └─ attempt_log.csv
 ├─ src/
